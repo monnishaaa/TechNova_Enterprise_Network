@@ -285,6 +285,32 @@ TechNova-Enterprise-Network/
 ```
 - [Router Configuration](Configuration/router-configuration.txt)
 
+## Project Screenshots
+
+### 1. Network Topology
+![Network Topology](Screenshots/01-Network-Topology.png)
+
+### 2. Router Interface Configuration
+![Router Interfaces](Screenshots/02-Router-Interfaces.png)
+
+### 3. Routing Table
+![Routing Table](Screenshots/03-Routing-Table.png)
+
+### 4. DHCP Configuration
+![DHCP Pools](Screenshots/04-DHCP-Pools.png)
+
+### 5. DHCP IP Address Allocation
+![DHCP Bindings](Screenshots/05-DHCP-Bindings.png)
+
+### 6. Interdepartment Connectivity
+![Interdepartment Ping](Screenshots/06-Interdepartment-Ping.png)
+
+### 7. DNS Resolution
+![DNS Test](Screenshots/07-DNS-Test.png)
+
+### 8. Web Server
+![TechNova Website](Screenshots/08-TechNova-Website.png)
+
 ## Disclaimer and Copyright
 
 This project was independently developed for educational and learning purposes using Cisco Packet Tracer.
