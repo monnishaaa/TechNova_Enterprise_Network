@@ -283,6 +283,7 @@ TechNova-Enterprise-Network/
 │
 └── README.md
 ```
+- [Router Configuration](Configuration/router-configuration.txt)
 
 ## Disclaimer and Copyright
 
